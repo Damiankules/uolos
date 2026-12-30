@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   ...buildMetadata(),
   icons: { icon: "/logo-mark.png", apple: "/logo-mark.png" },
+  verification: { google: "20eGWfEfpR1mqQJ0uHoNOaBMNAWLt5rXWyOk2fShgVw" },
 };
 
 export const viewport: Viewport = { themeColor: "#F7F4EE" };
