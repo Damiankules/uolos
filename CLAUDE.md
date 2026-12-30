@@ -36,5 +36,5 @@ Przed oddaniem pracy sprawdź, które punkty są zrobione, a które nie, i powie
 - [x] 9 Optymalizacja: AVIF+WebP w 480/640/960 (`<Picture>`, `npm run images`), lazy loading, cache w netlify.toml; Lighthouse mobile ~83–100 perf, 100 a11y/BP/SEO, desktop 99; axe WCAG 2.1 AA bez błędów. Do poprawy: LCP mobile ~4 s (symulacja)
 - [ ] 10 Testy: Chromium komputer+telefon OK (15 stron, CSP, formularz); brak testu Safari/Firefox (nie ma ich w środowisku); formularz FormSubmit nieaktywowany
 - [x] 11 Wdrożenie: domena, DNS, SSL, Netlify; kopia kodu na GitHub
-- [ ] 12 Analityka: GSC — weryfikacja meta tagiem (URL-prefix https://uolos.lt/) w layout.tsx; DNS TXT klient nie dodał. Do zrobienia: sitemap w GSC, Bing, GA4/Clarity po zgodzie
+- [ ] 12 Analityka: GSC zweryfikowane meta tagiem (URL-prefix https://uolos.lt/, layout.tsx — NIE usuwać tagu). Do zrobienia: zgłoszenie sitemap + prośba o indeksowanie w GSC, Bing Webmaster Tools, GA4/Clarity tylko z cookie consent
 - [ ] 13 Utrzymanie: brak monitoringu
